@@ -333,7 +333,7 @@ public class jFrameVisual extends javax.swing.JFrame {
     txtColegiado.setText("");
     txtClinica.setText("");
 }
-    
+//    Prueba de subir git
     /**
      * @param args the command line arguments
      */
